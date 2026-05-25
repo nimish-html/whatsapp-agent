@@ -1,0 +1,1 @@
+"""Kapso ↔ Hermes webhook bridge."""

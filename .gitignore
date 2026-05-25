@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.env.local
+.env.*.local
+.venv/
+google_token.json
+google_client_secret.json
+client_secret*.json
+*.xlsx
+.pytest_cache/
