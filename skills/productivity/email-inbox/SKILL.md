@@ -6,7 +6,7 @@ description: >
   mentions mail/messages from the last day. NEVER send email directly — use
   create_draft.py and wait for user approval via send_draft.py.
 version: 1.0.0
-author: hermes-kapso-fly
+author: whatsapp-agent
 license: MIT
 platforms: [linux, macos, windows]
 metadata:

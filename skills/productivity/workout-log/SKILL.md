@@ -7,7 +7,7 @@ description: >
   "workout tracker", "training log", "gym log", "what's my split today". Required for WhatsApp
   Kapso messages about training.
 version: 1.1.0
-author: hermes-kapso-fly
+author: whatsapp-agent
 license: MIT
 platforms: [linux, macos, windows]
 metadata:

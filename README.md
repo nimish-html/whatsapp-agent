@@ -28,8 +28,8 @@ Hermes runtime uses the official Docker image `nousresearch/hermes-agent:latest`
 ## Quick clone
 
 ```bash
-git clone https://github.com/nimish-html/hermes-kapso-fly.git
-cd hermes-kapso-fly
+git clone https://github.com/nimish-html/whatsapp-agent.git
+cd whatsapp-agent
 ```
 
 Or use **GitHub → Use this template** to create your own private fork.
@@ -54,7 +54,7 @@ MIT — see [LICENSE](LICENSE).
 
 ## Maintainers
 
-- **Public template (users clone this):** [nimish-html/hermes-kapso-fly](https://github.com/nimish-html/hermes-kapso-fly)
+- **Public template (users clone this):** [nimish-html/whatsapp-agent](https://github.com/nimish-html/whatsapp-agent)
 - **Private dev copy:** [nimish-html/hermes-agent](https://github.com/nimish-html/hermes-agent) — do not merge template export into `main`
 
 First-time publish: [PUBLISH.md](PUBLISH.md)

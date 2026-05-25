@@ -2,7 +2,7 @@
 
 Step-by-step plan: **you** do account/UI work on each platform, then **paste the prompt** into Cursor so the agent runs commands and edits files.
 
-**Starter repo:** [github.com/nimish-html/hermes-kapso-fly](https://github.com/nimish-html/hermes-kapso-fly)
+**Starter repo:** [github.com/nimish-html/whatsapp-agent](https://github.com/nimish-html/whatsapp-agent)
 
 Replace placeholders like `YOUR_APP_NAME` and `sk-...`. Paste real keys only inside Cursor prompts — never commit them to GitHub.
 
@@ -32,14 +32,14 @@ mkdir -p ~/projects/hermes-bot
 
 Nothing else — Cursor will clone for you.
 
-**Optional:** GitHub → open [hermes-kapso-fly](https://github.com/nimish-html/hermes-kapso-fly) → **Use this template** → create a private repo if you want your own fork.
+**Optional:** GitHub → open [whatsapp-agent](https://github.com/nimish-html/whatsapp-agent) → **Use this template** → create a private repo if you want your own fork.
 
 ### Paste into Cursor
 
 ```
-Clone the Hermes + Kapso + Fly.io starter template into ~/projects/hermes-bot/hermes-kapso-fly:
+Clone the Hermes + Kapso + Fly.io starter template into ~/projects/hermes-bot/whatsapp-agent:
 
-https://github.com/nimish-html/hermes-kapso-fly
+https://github.com/nimish-html/whatsapp-agent
 
 Then:
 1. Open the folder in Cursor
@@ -53,7 +53,7 @@ Do not commit API keys or OAuth files.
 
 | Path | Purpose |
 |------|---------|
-| `~/projects/hermes-bot/hermes-kapso-fly` | Deployable bot (Kapso + Fly + skills) |
+| `~/projects/hermes-bot/whatsapp-agent` | Deployable bot (Kapso + Fly + skills) |
 | `~/.hermes/` | Hermes runtime data (created in Step 2) |
 
 ---
@@ -100,7 +100,7 @@ Do not commit API keys.
 ```
 Set up Hermes to run locally with OpenAI.
 
-Repo path: ~/projects/hermes-bot/hermes-kapso-fly
+Repo path: ~/projects/hermes-bot/whatsapp-agent
 My API key: OPENAI_API_KEY=sk-PASTE_YOUR_KEY_HERE
 
 Do the following:
@@ -177,7 +177,7 @@ These files will be rsync'd to Fly later — never in the Docker image or git.
 ```
 Deploy my Hermes + Kapso bot to Fly.io.
 
-Repo: ~/projects/hermes-bot/hermes-kapso-fly
+Repo: ~/projects/hermes-bot/whatsapp-agent
 Fly app name: YOUR_APP_NAME
 Region: iad
 
@@ -331,6 +331,6 @@ Hermes 401 on Fly. Check OPENAI_API_KEY Fly secret and fly logs for [fly-boot] O
 
 ## Optional: private fork
 
-GitHub → [hermes-kapso-fly](https://github.com/nimish-html/hermes-kapso-fly) → **Use this template** → create private repo → clone your fork instead in Step 1.
+GitHub → [whatsapp-agent](https://github.com/nimish-html/whatsapp-agent) → **Use this template** → create private repo → clone your fork instead in Step 1.
 
 See also: [DEPLOY.md](DEPLOY.md) for operational details and webhook curl examples.

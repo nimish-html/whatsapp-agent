@@ -1,60 +1,43 @@
-# Push to a new GitHub repo (keep hermes-agent untouched)
+# Push to whatsapp-agent (keep hermes-agent untouched)
 
-The starter template must live in its **own repository**. Do **not** merge template changes into `hermes-agent`.
+The public starter template lives at **https://github.com/nimish-html/whatsapp-agent**.
 
-## Step 1 — Create empty repo on GitHub
+Do **not** merge template export branches into `hermes-agent` `main`.
 
-1. Go to [github.com/new](https://github.com/new)
-2. Owner: **nimish-html**
-3. Repository name: **hermes-kapso-fly**
-4. Public
-5. **Do not** add README, .gitignore, or license (this branch has them)
-6. Click **Create repository**
+## One-time push (maintainer)
 
-## Step 2 — Push the export branch
-
-From any machine with `git` and access to `nimish-html/hermes-agent`:
+Template code is on branch `hermes-kapso-fly-export` in `hermes-agent`:
 
 ```bash
 git clone https://github.com/nimish-html/hermes-agent.git
 cd hermes-agent
 git fetch origin hermes-kapso-fly-export
-git push git@github.com:nimish-html/hermes-kapso-fly.git origin/hermes-kapso-fly-export:main
+git push git@github.com:nimish-html/whatsapp-agent.git origin/hermes-kapso-fly-export:main
 ```
 
-Or with HTTPS:
+Or run from a checkout that has the export branch:
 
 ```bash
-git push https://github.com/nimish-html/hermes-kapso-fly.git origin/hermes-kapso-fly-export:main
+./scripts/push-to-new-repo.sh nimish-html whatsapp-agent
 ```
 
-## Step 3 — Enable GitHub template
+## After push
 
-1. Open **https://github.com/nimish-html/hermes-kapso-fly**
-2. **Settings** → check **Template repository**
-
-## Step 4 — Close the old PR (do not merge)
-
-Close [hermes-agent PR #1](https://github.com/nimish-html/hermes-agent/pull/1) without merging so `hermes-agent` `main` stays unchanged.
-
-Optional cleanup — delete the export branch from `hermes-agent` after push succeeds:
-
-```bash
-git push origin --delete hermes-kapso-fly-export
-git push origin --delete cursor/cloud-agent-1779652998075-a54nu   # optional
-```
+1. Open **https://github.com/nimish-html/whatsapp-agent**
+2. **Settings** → enable **Template repository**
+3. Close [hermes-agent PR #1](https://github.com/nimish-html/hermes-agent/pull/1) without merging
 
 ## Verify
 
-- [ ] `git clone https://github.com/nimish-html/hermes-kapso-fly.git` works
+- [ ] `git clone https://github.com/nimish-html/whatsapp-agent.git` works
 - [ ] No `client_secret*.json` or API keys in the tree
 - [ ] [AGENT-GUIDE.md](AGENT-GUIDE.md) clone URL works
 
-## Development workflow going forward
+## Development workflow
 
 | Repo | Purpose |
 |------|---------|
-| **nimish-html/hermes-agent** | Your private/dev integration work |
-| **nimish-html/hermes-kapso-fly** | Public template users clone |
+| **nimish-html/hermes-agent** | Private/dev integration work |
+| **nimish-html/whatsapp-agent** | Public template users clone |
 
-When you change integration code in `hermes-agent`, cherry-pick or copy updates to `hermes-kapso-fly` (sanitize personal IDs/secrets before push).
+When you change code in `hermes-agent`, copy or cherry-pick to `whatsapp-agent` (sanitize secrets and personal IDs first).
